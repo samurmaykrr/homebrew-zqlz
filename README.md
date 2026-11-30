@@ -1,7 +1,9 @@
 # ZQLZ Homebrew tap
 
 ```sh
-brew install --cask samurmaykrr/zqlz/zqlz
+brew tap samurmaykrr/zqlz
+brew trust samurmaykrr/zqlz
+brew install --cask zqlz
 ```
 
-Updated automatically on each [ZQLZ release](https://github.com/samurmaykrr/zqlz/releases).
+Apple Silicon only. Updated automatically on each [ZQLZ release](https://github.com/samurmaykrr/zqlz/releases).
